@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Banco local e segredos
+db.sqlite3
+.env
+
+# Cache de ferramentas
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
